@@ -1,0 +1,1 @@
+This program deals with the fastest method of searching (Hash table)
